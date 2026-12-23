@@ -49,7 +49,9 @@ Planned:
  VLAN implementation
 Inter-VLAN routing
  Further network testing and documentation
+## Network Topology
 
+![Network Topology](Topology.png)
 -Project Files
 
  Small-Business-Network-Project.pkt – Cisco Packet Tracer project file.
