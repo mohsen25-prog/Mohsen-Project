@@ -11,10 +11,6 @@ The network connects six computers, a server, and a printer through a Cisco rout
 
 ![Network Topology](./Topology.png)
 
-## Network Diagram
-
-![Network Diagram](./Network-Diagram.png)
-
 ## Network Devices
 
 - Cisco 2911 Router
